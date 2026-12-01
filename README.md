@@ -13,7 +13,7 @@
 1. **Review Sentiment & Aspect-Based Sentiment Analysis (ABSA)**: Computes overall review polarity (`Positive` / `Neutral` / `Negative`, confidence, and estimated 1–5 star score) alongside clause-aware aspect sentiment for **Price, Service, Rooms, Food, Location, Cleanliness, Amenities**, and custom user-defined aspects.
 2. **User Request Intent Classification & Entity Extraction**: Classifies natural-language traveler requests into 8 actionable travel intents (`Flight Booking`, `Hotel Reservation`, `Itinerary Planning`, `Restaurant Recommendation`, etc.) and extracts both Transformer NER spans (`LOC`, `ORG`, `PER`, `MISC`) and structured travel slots (`DATE`, `MONEY`, `PARTY`, `Origin → Destination`).
 3. **Multi-Label Travel Topic Detection**: Identifies co-occurring review themes (`Accommodation & Rooms`, `Food & Dining`, `Customer Service & Staff`, `Price & Value`, `Transportation & Flights`, `Sightseeing & Attractions`, etc.) with adjustable entailment thresholds and radar charts.
-4. **Streamlit Community Cloud Ready**: Configured with PyTorch CPU wheel index (`--extra-index-url https://download.pytorch.org/whl/cpu`) and compact safetensors models (~1.1 GB total across all 3 models) for one-click free deployment on [Streamlit Community Cloud](https://share.streamlit.io).
+4. **Streamlit Community Cloud Deployed**: Configured with PyTorch CPU wheel index (`--extra-index-url https://download.pytorch.org/whl/cpu`) and compact safetensors models (~1.1 GB total across all 3 models), deployed live on [Streamlit Community Cloud](https://mytravelapper-oh8ctavmq9ndm2xnbruyx3.streamlit.app/).
 
 ## Project Structure
 

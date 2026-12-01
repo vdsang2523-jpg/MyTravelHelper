@@ -7,8 +7,8 @@ from typing import Any
 APP_TITLE = "MyTravelHelper"
 APP_SUBTITLE = "Local Hugging Face NLP Travel Assistant — Reviews, Aspects, Topics, Intents & Entities"
 
-# Placeholder / live URL for Streamlit Community Cloud deployment (Advanced Task 4)
-STREAMLIT_CLOUD_URL = "https://mytravelhelper-25127487.streamlit.app"
+# Live URL for Streamlit Community Cloud deployment (Advanced Task 4)
+STREAMLIT_CLOUD_URL = "https://mytravelapper-oh8ctavmq9ndm2xnbruyx3.streamlit.app/"
 
 MODEL_REGISTRY: dict[str, dict[str, Any]] = {
     "sentiment": {
