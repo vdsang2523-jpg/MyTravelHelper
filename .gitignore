@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+
+# Environment & local secrets (never commit or submit)
+.env
+.streamlit/secrets.toml
+
+# Hugging Face / Transformers local model cache (DO NOT SUBMIT model weights)
+hf_cache/
+models/
+model_cache/
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
